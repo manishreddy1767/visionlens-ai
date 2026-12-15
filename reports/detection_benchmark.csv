@@ -1,6 +1,11 @@
 image,threshold,objects_detected,classes,confidence,time_seconds
-sample.jpg,0.5,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.205
-sample.jpg,0.6,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.0184
-sample.jpg,0.7,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.0188
-sample.jpg,0.8,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.0201
-sample.jpg,0.9,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.018
+object1.jpg,0.5,2,"{'cat': 1, 'dog': 1}",99.73,0.1095
+object1.jpg,0.6,2,"{'cat': 1, 'dog': 1}",99.73,0.0161
+object1.jpg,0.7,2,"{'cat': 1, 'dog': 1}",99.73,0.0155
+object1.jpg,0.8,2,"{'cat': 1, 'dog': 1}",99.73,0.0161
+object1.jpg,0.9,2,"{'cat': 1, 'dog': 1}",99.73,0.016
+object2.jpg,0.5,6,"{'car': 2, 'bus': 1, 'person': 3}",74.36,0.0156
+object2.jpg,0.6,4,"{'car': 1, 'bus': 1, 'person': 2}",81.91,0.0159
+object2.jpg,0.7,4,"{'car': 1, 'bus': 1, 'person': 2}",81.91,0.0173
+object2.jpg,0.8,1,{'car': 1},99.87,0.0207
+object2.jpg,0.9,1,{'car': 1},99.87,0.0193
