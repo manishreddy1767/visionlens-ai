@@ -1,0 +1,4 @@
+method,character_error_rate,word_error_rate,exact_match,confidence,time_seconds
+adaptive,0.769,5.0,90.0,93.917,0.24559999999999998
+grayscale,0.769,5.0,90.0,94.784,0.23285
+otsu,0.769,5.0,90.0,94.983,0.22322999999999998

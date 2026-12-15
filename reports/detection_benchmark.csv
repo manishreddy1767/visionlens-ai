@@ -1,0 +1,6 @@
+image,threshold,objects_detected,classes,confidence,time_seconds
+sample.jpg,0.5,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.205
+sample.jpg,0.6,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.0184
+sample.jpg,0.7,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.0188
+sample.jpg,0.8,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.0201
+sample.jpg,0.9,3,"{'dog': 1, 'car': 1, 'bicycle': 1}",99.65,0.018
