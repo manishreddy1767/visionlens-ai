@@ -17,7 +17,12 @@ TESSERACT_PATH = shutil.which("tesseract") or (
 MODEL_CONFIG = MODELS_DIR / "deploy.prototxt"
 MODEL_WEIGHTS = MODELS_DIR / "mobilenet_iter_73000.caffemodel"
 
-CONFIDENCE_THRESHOLD = 0.80
+# Default confidence thresholds
+OCR_CONFIDENCE_THRESHOLD = 0.80
+DETECTION_CONFIDENCE_THRESHOLD = 0.60
+
+# Backward compatibility
+CONFIDENCE_THRESHOLD = OCR_CONFIDENCE_THRESHOLD
 
 CLASS_NAMES = [
     "background", "aeroplane", "bicycle", "bird",

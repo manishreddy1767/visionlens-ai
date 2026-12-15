@@ -8,7 +8,7 @@ from src.config import (
     MODEL_CONFIG,
     MODEL_WEIGHTS,
     CLASS_NAMES,
-    CONFIDENCE_THRESHOLD
+    DETECTION_CONFIDENCE_THRESHOLD
 )
 
 from src.preprocessing import preprocess_for_detection
@@ -30,7 +30,7 @@ def load_model():
     )
 
 
-def detect_objects(image, threshold=CONFIDENCE_THRESHOLD):
+def detect_objects(image, threshold=DETECTION_CONFIDENCE_THRESHOLD):
     """Detect objects with confidence-based filtering."""
 
     start_time = time.perf_counter()

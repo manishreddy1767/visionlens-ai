@@ -3,7 +3,7 @@ import pytesseract
 import time
 
 from pytesseract import Output
-from src.config import TESSERACT_PATH, CONFIDENCE_THRESHOLD
+from src.config import TESSERACT_PATH, OCR_CONFIDENCE_THRESHOLD
 from src.preprocessing import preprocess_for_ocr
 
 pytesseract.pytesseract.tesseract_cmd = TESSERACT_PATH
@@ -11,7 +11,7 @@ pytesseract.pytesseract.tesseract_cmd = TESSERACT_PATH
 
 def recognize_text(
     image,
-    threshold=CONFIDENCE_THRESHOLD,
+    threshold=OCR_CONFIDENCE_THRESHOLD,
     method="otsu",
     language="eng"
 ):

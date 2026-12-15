@@ -7,6 +7,10 @@ from PIL import Image
 from src.ocr import recognize_text
 from src.object_detection import detect_objects
 
+from src.config import (
+    OCR_CONFIDENCE_THRESHOLD,
+    DETECTION_CONFIDENCE_THRESHOLD
+)
 
 st.set_page_config(
     page_title="VisionLens AI",
@@ -24,12 +28,21 @@ mode = st.sidebar.radio(
     ["Text Recognition (OCR)", "Object Detection"]
 )
 
+is_ocr = mode == "Text Recognition (OCR)"
+
+default_threshold = (
+    OCR_CONFIDENCE_THRESHOLD
+    if is_ocr
+    else DETECTION_CONFIDENCE_THRESHOLD
+)
+
 threshold = st.sidebar.slider(
     "Confidence Threshold (%)",
     min_value=0,
     max_value=100,
-    value=80,
-    step=5
+    value=round(default_threshold * 100),
+    step=5,
+    key="ocr_threshold" if is_ocr else "detection_threshold"
 ) / 100
 
 method = "otsu"
